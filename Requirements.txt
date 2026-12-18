@@ -1,0 +1,2 @@
+# Core model, data loading (.pt/.pth), training and tests.
+torch>=2.1

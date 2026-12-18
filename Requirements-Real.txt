@@ -1,0 +1,7 @@
+-r requirements.txt
+
+# Pretrained BERT and tokenizer for real-data runs.
+transformers>=4.30
+
+# Optional dependency for loading .npz split files (use .pt to avoid it).
+numpy>=1.24
