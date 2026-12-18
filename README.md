@@ -1,4 +1,4 @@
-# RMI-AGC — PyTorch implementation
+# RMI-AGC — Paper Implementation
 
 A PyTorch implementation of **RMI-AGC** (*Robust Multimodal Intent Recognition with Adaptive Graph Completion for Missing Modalities*). The repository contains the model, training/evaluation entry point, tests, and a loader for preprocessed MIntRec, MIntRec2.0, and MELD-DA features. Dataset contents are intentionally not included; the corresponding directories are committed as empty placeholders.
 All benchmark datasets used in this study are publicly available and could be downloaded alongside the released code for reproducability[MIntRec:https://github.com/thuiar/MIntRec; MIntRec2.0 https://github.com/thuiar/MIntRec2.0}; MELD https://affective-meld.github.io; also it could be downloaded directly via https://web.eecs.umich.edu/~mihalcea/downloads/MELD.Raw.tar.gz or https://huggingface.co/datasets/declare-lab/MELD/resolve/main/MELD.Raw.tar.gz]
